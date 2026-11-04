@@ -1,0 +1,43 @@
+test_adr_heading_id_mismatch_fails (test_contract_checks.ContractChecksTest.test_adr_heading_id_mismatch_fails) ... ok
+test_adr_title_status_and_link_mismatches_fail (test_contract_checks.ContractChecksTest.test_adr_title_status_and_link_mismatches_fail) ... ok
+test_commented_error_array_cannot_mask_computed_array (test_contract_checks.ContractChecksTest.test_commented_error_array_cannot_mask_computed_array) ... ok
+test_comments_and_unrelated_get_do_not_trigger (test_contract_checks.ContractChecksTest.test_comments_and_unrelated_get_do_not_trigger) ... ok
+test_comments_inside_error_array_are_ignored (test_contract_checks.ContractChecksTest.test_comments_inside_error_array_are_ignored) ... ok
+test_computed_error_array_fails_closed (test_contract_checks.ContractChecksTest.test_computed_error_array_fails_closed) ... ok
+test_consistent_contracts_pass (test_contract_checks.ContractChecksTest.test_consistent_contracts_pass) ... ok
+test_duplicate_adr_id_in_files_fails (test_contract_checks.ContractChecksTest.test_duplicate_adr_id_in_files_fails) ... ok
+test_duplicate_adr_id_in_index_fails (test_contract_checks.ContractChecksTest.test_duplicate_adr_id_in_index_fails) ... ok
+test_duplicate_environment_consumer_fails (test_contract_checks.ContractChecksTest.test_duplicate_environment_consumer_fails) ... ok
+test_duplicate_environment_source_values_fail (test_contract_checks.ContractChecksTest.test_duplicate_environment_source_values_fail) ... ok
+test_duplicate_error_code_fails (test_contract_checks.ContractChecksTest.test_duplicate_error_code_fails) ... ok
+test_infrastructure_missing_and_extra_fail (test_contract_checks.ContractChecksTest.test_infrastructure_missing_and_extra_fail) ... ok
+test_literal_environment_accesses_and_aliases_fail (test_contract_checks.ContractChecksTest.test_literal_environment_accesses_and_aliases_fail) ... ok
+test_missing_adr_file_fails (test_contract_checks.ContractChecksTest.test_missing_adr_file_fails) ... ok
+test_missing_environment_consumer_fails (test_contract_checks.ContractChecksTest.test_missing_environment_consumer_fails) ... ok
+test_missing_error_code_fails (test_contract_checks.ContractChecksTest.test_missing_error_code_fails) ... ok
+test_nonliteral_environment_source_fails (test_contract_checks.ContractChecksTest.test_nonliteral_environment_source_fails) ... ok
+test_stale_environment_name_fails (test_contract_checks.ContractChecksTest.test_stale_environment_name_fails) ... ok
+test_stale_error_code_fails (test_contract_checks.ContractChecksTest.test_stale_error_code_fails) ... ok
+test_unindexed_adr_fails (test_contract_checks.ContractChecksTest.test_unindexed_adr_fails) ... ok
+test_backend_implementation_without_test_fails (test_tdd_check.TddGitIntegrationTest.test_backend_implementation_without_test_fails) ... ok
+test_corresponding_backend_test_passes (test_tdd_check.TddGitIntegrationTest.test_corresponding_backend_test_passes) ... ok
+test_current_scope_shrink_does_not_bypass_gate (test_tdd_check.TddGitIntegrationTest.test_current_scope_shrink_does_not_bypass_gate) ... ok
+test_deletion_requires_test (test_tdd_check.TddGitIntegrationTest.test_deletion_requires_test) ... ok
+test_invalid_base_fails_closed (test_tdd_check.TddGitIntegrationTest.test_invalid_base_fails_closed) ... ok
+test_invalid_current_configuration_fails_closed (test_tdd_check.TddGitIntegrationTest.test_invalid_current_configuration_fails_closed) ... ok
+test_missing_base_configuration_fails_closed (test_tdd_check.TddGitIntegrationTest.test_missing_base_configuration_fails_closed) ... ok
+test_no_changes_pass (test_tdd_check.TddGitIntegrationTest.test_no_changes_pass) ... ok
+test_rename_outside_scope_still_requires_test (test_tdd_check.TddGitIntegrationTest.test_rename_outside_scope_still_requires_test) ... ok
+test_unrelated_implementation_does_not_trigger (test_tdd_check.TddGitIntegrationTest.test_unrelated_implementation_does_not_trigger) ... ok
+test_web_implementation_requires_web_test (test_tdd_check.TddGitIntegrationTest.test_web_implementation_requires_web_test) ... ok
+test_deleted_or_only_renamed_test_does_not_satisfy_gate (test_tdd_check.TddScopesTest.test_deleted_or_only_renamed_test_does_not_satisfy_gate) ... ok
+test_empty_and_unsupported_scopes_fail (test_tdd_check.TddScopesTest.test_empty_and_unsupported_scopes_fail) ... ok
+test_leading_dot_slash_is_normalized (test_tdd_check.TddScopesTest.test_leading_dot_slash_is_normalized) ... ok
+test_recursive_glob_matches_zero_or_more_directories (test_tdd_check.TddScopesTest.test_recursive_glob_matches_zero_or_more_directories) ... ok
+test_rename_and_delete_records_keep_old_paths (test_tdd_check.TddScopesTest.test_rename_and_delete_records_keep_old_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.975s
+
+OK
+Resolved 38 packages in 82ms

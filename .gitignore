@@ -1,0 +1,16 @@
+.cache/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+*.pyc
+*.tsbuildinfo
+.env
+infra/.terraform/
+*.tfstate
+*.tfstate.*
+mutants/
+reports/
+*.egg-info/

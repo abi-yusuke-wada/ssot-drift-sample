@@ -1,0 +1,88 @@
+python3 scripts/check_contracts.py
+PASS environment keys: 2 keys agree across 3 files
+PASS error codes: 2 codes agree
+PASS ADR index: 1 decisions agree
+python3 -m unittest discover -s tests -v
+python3 scripts/check-locks.py
+
+up to date in 1s
+Dependency locks: PASS
+uv run --directory backend --no-sync ruff check app tests
+All checks passed!
+uv run --directory backend --no-sync ruff format --check app tests
+11 files already formatted
+uv run --directory backend --no-sync pytest
+============================= test session starts ==============================
+platform linux -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0
+rootdir: /root/develop/neta/projects/20261104-ssot-drift/backend
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0, platformdirs-4.14.3
+collected 18 items
+
+tests/test_api.py .....                                                  [ 27%]
+tests/test_tasks.py .............                                        [100%]
+
+============================== 18 passed in 0.50s ==============================
+npm --prefix web run lint
+
+> ssot-drift-web@0.1.0 lint
+> tsc --noEmit
+
+npm --prefix web test
+
+> ssot-drift-web@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.0 /root/develop/neta/projects/20261104-ssot-drift/web
+
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  15:01:07
+   Duration  283ms (transform 32%, import 31%, tests 28%, worker 8%)
+
+bash scripts/codegen-types.sh --check
+✨ openapi-typescript 7.13.0
+🚀 /tmp/nix-shell.AYJdo0/tmp.sx4mWt43Xs/openapi.json → /tmp/nix-shell.AYJdo0/tmp.sx4mWt43Xs/generated.ts [37.6ms]
+OpenAPI generated types: PASS
+npm --prefix web run build
+
+> ssot-drift-web@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v8.3.5 building client environment for production...
+transforming...
+✓ 18 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:  0.32 kB
+dist/assets/index-BxcxXE_e.css    2.67 kB │ gzip:  1.09 kB
+dist/assets/index-C767A7oq.js   222.87 kB │ gzip: 70.03 kB
+
+✓ built in 504ms
+tofu -chdir=infra fmt -check -recursive
+tofu -chdir=infra init -backend=false -input=false
+[0m[1mInitializing modules...[0m
+
+[0m[1mInitializing provider plugins...[0m
+
+[0m[1m[32mOpenTofu has been successfully initialized![0m[32m[0m
+[0m[32m
+You may now begin working with OpenTofu. Try running "tofu plan" to see
+any changes that are required for your infrastructure. All OpenTofu commands
+should now work.
+
+If you ever set or change modules or backend configuration for OpenTofu,
+rerun this command to reinitialize your working directory. If you forget, other
+commands will detect it and remind you to do so if necessary.[0m
+tofu -chdir=infra validate
+[32m[1mSuccess![0m The configuration is valid.[0m
+tofu -chdir=infra test
+tests/application.tftest.hcl... [32mpass[0m[0m
+  run "development_configuration"... [32mpass[0m[0m
+  run "production_configuration"... [32mpass[0m[0m
+  run "invalid_environment_is_rejected"... [32mpass[0m[0m
+
+[32mSuccess![0m[0m 3 passed, 0 failed.

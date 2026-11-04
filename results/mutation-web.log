@@ -1,0 +1,33 @@
+npm --prefix web run mutation
+
+> ssot-drift-web@0.1.0 mutation
+> stryker run stryker.conf.json
+
+[32m14:58:20 (1189702) INFO ProjectReader[39m Found 1 of 14 file(s) to be mutated.
+[32m14:58:21 (1189702) INFO Instrumenter[39m Instrumented 1 source file(s) with 22 mutant(s)
+[32m14:58:21 (1189702) INFO ConcurrencyTokenProvider[39m Creating 2 test runner process(es).
+[32m14:58:22 (1189702) INFO BroadcastReporter[39m Detected that current console does not support the "progress" reporter, downgrading to "progress-append-only" reporter
+[32m14:58:23 (1189702) INFO DryRunExecutor[39m Starting initial test run (vitest test runner with "perTest" coverage analysis). This may take a while.
+[32m14:58:24 (1189702) INFO DryRunExecutor[39m Initial test run succeeded. Ran 7 tests in 0 seconds (net 12.20821500000011 ms, overhead 679.7917849999999 ms).
+
+All tests/tasks.test.ts
+  ✓ summarizeTasks > counts completed and remaining tasks separately [line 12] (killed 5)
+  ~ summarizeTasks > handles an empty list [line 16] (covered 5)
+  ~ summarizeTasks > handles a list with no remaining tasks [line 20] (covered 5)
+  ✓ visibleTasks > selects only active tasks while preserving their order [line 26] (killed 8)
+  ✓ visibleTasks > selects only completed tasks [line 30] (killed 7)
+  ✓ visibleTasks > returns an independent array for the all filter [line 34] (killed 2)
+  ~ visibleTasks > returns an empty list when no tasks match [line 42] (covered 16)
+
+Ran 1.09 tests per mutant on average.
+----------|------------------|----------|-----------|------------|----------|----------|
+          | % Mutation score |          |           |            |          |          |
+File      |  total | covered | # killed | # timeout | # survived | # no cov | # errors |
+----------|--------|---------|----------|-----------|------------|----------|----------|
+All files | 100.00 |  100.00 |       22 |         0 |          0 |        0 |        0 |
+ tasks.ts | 100.00 |  100.00 |       22 |         0 |          0 |        0 |        0 |
+----------|--------|---------|----------|-----------|------------|----------|----------|
+[32m14:58:28 (1189702) INFO MutationTestReportHelper[39m Final mutation score of 100.00 is greater than or equal to break threshold 80
+[32m14:58:28 (1189702) INFO JsonReporter[39m Your report can be found at: file:///root/develop/neta/projects/20261104-ssot-drift/web/reports/mutation/mutation.json
+[32m14:58:28 (1189702) INFO HtmlReporter[39m Your report can be found at: file:///root/develop/neta/projects/20261104-ssot-drift/web/reports/mutation/mutation.html
+[32m14:58:28 (1189702) INFO MutationTestExecutor[39m Done in 8 seconds.

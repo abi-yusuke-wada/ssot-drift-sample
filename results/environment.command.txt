@@ -1,0 +1,1 @@
+nix develop --command python3 tools/versions.py
