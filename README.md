@@ -96,4 +96,4 @@ nix develop --command make mutation-web
 実行したコマンド・結果は[verification.md](verification.md)と`results/`に保存します。
 Qiitaリポジトリの記事ファイルは`public/20260810.md`です。
 
-Nix環境で`make ci`が成功しました。検出器37件、API18件、web7件、OpenTofuのplanテスト3件が通っています。ミューテーション検査ではbackendの29 mutantsとwebの22 mutantsをすべて検出しました。
+Nix環境で`make ci`が成功しました。検出器37件、backend18件（API5件・サービス13件）、web7件、OpenTofuのplanテスト3件が通っています。ミューテーション検査ではbackendの29 mutantsとwebの22 mutantsをすべて検出しました。

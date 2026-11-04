@@ -9,7 +9,7 @@
 2. API型と依存ロックの再生成結果が保存済みのファイルと一致するか。
    OpenAPI生成型の比較とPython/npmのロック検査が成功。検査は生成型・npmロックの原本を上書きしない。
 3. サンプル自体も実行・ビルドできるか。
-   APIテスト18件、画面のドメインテスト7件、TypeScript型検査、Viteビルド、OpenTofuの構文検証とplanテスト3件が成功。
+   backendテスト18件（API5件・サービス13件）、画面のドメインテスト7件、TypeScript型検査、Viteビルド、OpenTofuの構文検証とplanテスト3件が成功。
 
 ## 実行環境
 
@@ -37,7 +37,8 @@ python3 tools/record.py ci nix develop --command make ci
 
 - `results/codegen.command.txt`と`results/codegen.*.log`: 初回の型生成。終了コード0。
 - `results/ci.command.txt`と`results/ci.*.log`: 統合検証。終了コード0。
-- `results/mutation-web.log`: frontendミューテーション検査の実際の出力。
+- `results/mutation-web.stdout.log`と`results/mutation-web.stderr.log`: 最終配置で再実行したfrontendミューテーション検査。初回の記録は`results/mutation-web-initial.log`。
+- `results/mutation-web.report.json`: 同じ実行のJSONレポート。`testFiles`には最終配置の`tests/domain/tasks.test.ts`が記録されている。テキストレポート上は`All tests/tasks.test.ts`と表示される。
 - `results/backend-mutation.log`: `mutmut run --max-children 2`の実際の出力。
 
 ## 結果
@@ -48,7 +49,7 @@ python3 tools/record.py ci nix develop --command make ci
 | エラーコード | 2コードが一致 |
 | ADR | 1件の索引と文書が一致 |
 | 検出器テスト | 37件成功 |
-| APIテスト | 18件成功 |
+| backendテスト | 18件成功（API5件・サービス13件） |
 | webテスト | 7件成功 |
 | Python/npmロック | 比較成功 |
 | OpenAPI生成型 | 再生成結果が一致 |
